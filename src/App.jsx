@@ -1,6 +1,8 @@
 import Header from "./header.jsx";
 import Hero from "./hero-seciton.jsx";
 import Tez from "./tez.jsx";
+import Klient from "./klient.jsx";
+import Skid from "./skid.jsx";
 
 const App = () => {
   return (
@@ -8,6 +10,8 @@ const App = () => {
       <Header />
       <Hero />
       <Tez />
+      <Klient />
+      <Skid />
     </>
   );
 };

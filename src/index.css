@@ -15,3 +15,31 @@
 .header {
   box-shadow: 0px 4px 20px 0px #e8e8e89c;
 }
+
+.slider {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 20px;
+}
+
+.card {
+  flex: 0 0 300px;
+  background: #f5f5f5;
+  border-radius: 12px;
+  padding: 20px;
+  scroll-snap-align: start;
+}
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.skid {
+  background-image: url(./assets/img/skid-section-person.png);
+  background-repeat: no-repeat;
+  background-size: 300px 393px;
+  background-position: right center;
+  background-color: #0058ff;
+  border-radius: 40px;
+}
